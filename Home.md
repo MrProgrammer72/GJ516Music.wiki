@@ -1,4 +1,12 @@
-## ᴅ ᴇᴘʟᴏʏ ᴏɴ ᴠᴘꜱ ꜱᴇʀᴠᴇʀ's 📡
+<a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+<h1> <img src="https://github.com/MrProgrammer72/MrProgrammer72/blob/main/resources/codes.webp" width="70px">ʜᴇʏ ᴛʜᴇʀᴇ, ᴛʜɪꜱ ɪꜱ ᴍʀ.ᴘʀᴏɢʀᴀᴍᴍᴇʀ
+
+ </h1><p align="center">
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?duration=4000&color=FFA500&multiline=true&width=550&height=200&lines=HEY+BABY++%E2%9C%A8++;I'M+Jay+Programmer+How+To%2C+%F0%9F%92%AB;GJ516Music+Deploy+On%F0%9F%8E%93;Vps+Server+)](https://git.io/typing-svg)
+ <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"></a>
+    
+</h1><p align="center"> <b> Deploy on Vps </b>
 
  - Get your [NecesseryVariables](https://github.com/MrProgrammer72/GJ516Music/blob/master/sample.env) 
  - Upgrade and Update by : 
