@@ -45,3 +45,6 @@
 <p><a href="https://t.me/export_gabbar"><img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram" width="120""/></a></p> <img src="https://readme-typing-svg.herokuapp.com?color=00FF00&width=420&lines=If+there+is+any+problem✨;contact+me+on+telegram+%E2%9D%A4%EF%B8%8F"> 
 
  </p>
+<p align="center"> 
+  <img src="https://te.legra.ph/file/c45bdbdc46b3f95143e89.jpg"> 
+ </p> 
